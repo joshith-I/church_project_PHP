@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="static/CSS/movements_list/youth.css">
+    <link rel="stylesheet" href="static/CSS/style.css">
+
+    <title>Parish Council | St. Joseph's Church, Kalimar</title>
+    <script src="static/JS/translations.js" defer></script>
+    <script src="static/JS/i18n.js" defer></script>
+</head>
+
+<body>
+    <header class="Name">
+        <div class="church-brand">
+            <div class="logo">
+                <img src="images/logo.jpeg" alt="Church logo" data-i18n-alt="alt.logo">
+            </div>
+            <div class="brand-text-container">
+                <h1 data-i18n="brand.name">ST. JOSEPH'S CHURCH, KALIMAR</h1>
+                <span class="diocese-subtitle" data-i18n="brand.diocese">Kottar Diocese</span>
+            </div>
+        </div>
+        <nav class="navigation" aria-label="Main">
+            <a class="home" href="index.php" data-i18n="nav.home">Home</a>
+            <a class="about" href="about.php" data-i18n="nav.about">About</a>
+            <div class="dropdown">
+                <a class="councils" href="#" onclick="toggleDropdown(event)" data-i18n="nav.councils">Councils</a>
+                <div class="dropdown-content" id="councilsDropdown">
+                    <a href="church_council.html" data-i18n="nav.church_council">Church Council</a>
+                    <a href="Committees.html" data-i18n="nav.Committees">Committees</a>
+                    <a href="movement.html" data-i18n="nav.movements">Movements</a>
+                    <a href="associations.html" data-i18n="nav.associations">Associations</a>
+                    <a href="Anbiyams.html" data-i18n="nav.Anbiyams">Anbiyams</a>
+                </div>
+            </div>
+            <a class="gallery" href="gallery.php" data-i18n="nav.gallery">Gallery</a>
+            <a class="contact" href="contact.php" data-i18n="nav.contact">Contact</a>
+        </nav>
+    </header>
+    <div class="youth_container">
+        <h2 class="youth_title" data-i18n="church_council.title">Parish Council</h2>
+        <div class="youth_image">
+            <img src="images/ycs.jpg" data-i18n-alt="alt.parishcouncil">
+        </div>
+
+        <p class="title" data-i18n="church_council.about">About</p>
+        <p class="about_para" data-i18n="church_council.about_para">The Young Christian Students (YCS) of St. Joseph
+            Church,
+            Kalimar, is a movement
+            that brings together young Christian students of the parish to grow in faith, develop a
+            sense of responsibility, and respond positively to the needs of others. Through fellowship,
+            awareness, and service, YCS encourages students to live their Christian values in their daily
+            lives and to contribute meaningfully to their parish, school, and community.</p>
+        <div class="activities">
+            <div class="helps">
+                <h1 data-i18n="church_council.helps">Helps made by our Church</h1>
+
+            </div>
+        </div>
+        <div class="close"></div>
+    </div>
+    <div class="footer">
+        <p data-i18n="footer.copyright">Copyright &copy; 2026 St. Joseph's Church, Kalimar. All rights reserved.</p>
+        <p><span data-i18n="footer.designed">Designed by</span> I. Joshith</p>
+        <p><span data-i18n="footer.call">Contact us at</span> +91 98422 72259</p>
+        <p><span data-i18n="footer.email">Email us at:</span> stjosephchurchkalimar@gmail.com</p>
+    </div>
+    <script src="static/JS/script.js"></script>
+</body>
+
+</html>

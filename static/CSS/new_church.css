@@ -1,0 +1,96 @@
+/*New Church page CSS (new_church.html)
+  Loaded after style.css and uses only its colour tokens (--c-*), so it follows the
+  same palette as the rest of the site: brown headings, goldenrod frames, cream page,
+  system font stack. Mirrors the text-box look of the About page.*/
+:root{
+    --nc-gutter: 40px;
+    --nc-max: 1100px;
+}
+
+.nc-page{
+    max-width: var(--nc-max);
+    margin: 0 auto;
+    padding: 0 var(--nc-gutter);
+    color: var(--c-text);
+}
+
+.nc-title{
+    margin: 0.67em 0 10px;
+    color: var(--c-heading);
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* hero photo */
+.nc-hero{
+    margin: 5px 0 20px;
+}
+.nc-hero img{
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 460px;
+    object-fit: cover;
+    border: 3px solid var(--c-goldenrod);
+}
+
+/* one framed text box per topic */
+.nc-card{
+    margin: 0 0 20px;
+    padding: 10px 15px;
+    border: 3px solid var(--c-goldenrod);
+    text-align: justify;
+    font-size: 16px;
+    color: var(--c-text);
+    overflow-wrap: break-word;
+}
+.nc-card p{
+    margin: 0 0 12px;
+    line-height: 1.6;
+    font-weight: normal;
+    color: var(--c-text);
+}
+.nc-card p:last-child{
+    margin-bottom: 0;
+}
+.nc-head{
+    margin: 0.5em 0 10px;
+    color: var(--c-heading);
+    font-size: 22px;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+/*Tablet and phone*/
+@media (max-width: 900px){
+    :root{
+        --nc-gutter: 20px;
+    }
+    .nc-title{
+        font-size: 24px;
+    }
+    .nc-head{
+        font-size: 20px;
+    }
+    .nc-card{
+        text-align: left;
+    }
+    .nc-hero img{
+        max-height: 340px;
+    }
+}
+@media (max-width: 480px){
+    .nc-card{
+        font-size: 15px;
+    }
+}
+
+/*Tamil: keep text justified with proper word breaks (desktop only, like the About page)*/
+@media (min-width: 901px){
+    html[lang="ta"] .nc-card{
+        text-align: justify;
+        text-justify: inter-word;
+    }
+}

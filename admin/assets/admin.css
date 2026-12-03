@@ -1,0 +1,86 @@
+/* Admin area styles (kept separate from the public website CSS). Extended in Phase 6. */
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Tamil",sans-serif;background:#f4f1ea;color:#222;line-height:1.5}
+.auth-box{max-width:26rem;margin:2.5rem auto;padding:1.5rem;background:#fff;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.auth-box h1{font-size:1.35rem;margin:.2rem 0 1rem;color:#5a2d0c}
+label{display:block;margin:.8rem 0 .25rem;font-weight:600}
+input[type=text],input[type=email],input[type=password]{width:100%;padding:.7rem;font-size:1rem;border:1px solid #bbb;border-radius:6px}
+button,.btn{display:inline-block;margin-top:1.1rem;padding:.75rem 1.3rem;font-size:1rem;background:#5a2d0c;color:#fff;border:0;border-radius:6px;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover{background:#7a3f12}
+.error{background:#fde8e8;border:1px solid #e0a0a0;color:#7a1010;padding:.7rem;border-radius:6px;margin:.8rem 0}
+.ok{background:#e6f4e6;border:1px solid #9cc79c;color:#145214;padding:.7rem;border-radius:6px;margin:.8rem 0}
+.hint{font-size:.9rem;color:#555}
+.topbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;background:#5a2d0c;color:#fff;padding:.7rem 1rem}
+.topbar form{margin:0}.topbar button{margin:0;background:#fff;color:#5a2d0c;padding:.4rem .9rem}
+.page{max-width:60rem;margin:1.5rem auto;padding:0 1rem}
+
+/* ===== Dashboard layout (mobile first) ===== */
+.topbar{position:sticky;top:0;z-index:20;gap:.6rem}
+.topbar .brand{flex:1 1 auto}
+.topbar .who{font-size:.9rem;opacity:.9}
+.menu-toggle{display:inline-block;margin:0;padding:.5rem .9rem;background:#fff;color:#5a2d0c;min-height:44px}
+.lang-switch{display:flex;gap:.3rem;align-items:center}
+.lang-switch button{margin:0;padding:.4rem .7rem;min-height:40px;background:transparent;color:#fff;border:1px solid #fff}
+.lang-switch button[aria-pressed="true"]{background:#fff;color:#5a2d0c}
+.lang-switch span{opacity:.6}
+.shell{display:block}
+.sidenav{display:none;background:#fff;border-bottom:1px solid #ddd;padding:.4rem}
+.sidenav.open{display:block}
+.sidenav a,.sidenav .disabled,.sidenav .linklike{display:block;width:100%;text-align:left;padding:.75rem .9rem;margin:0;color:#3b1d06;text-decoration:none;border-radius:6px;font-size:1rem;background:none;min-height:44px}
+.sidenav a:hover,.sidenav .linklike:hover{background:#f0e6d8}
+.sidenav a.current{background:#5a2d0c;color:#fff;font-weight:600}
+.sidenav .disabled{color:#999;cursor:not-allowed}
+.sidenav form{margin:0}
+.content{padding:1rem;max-width:62rem}
+.content h1{margin-top:.2rem;color:#5a2d0c;font-size:1.5rem}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin:1rem 0}
+.stat{background:#fff;border-radius:10px;padding:1rem;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.stat .n{display:block;font-size:2rem;font-weight:700;color:#5a2d0c;line-height:1.1}
+.stat .l{font-size:.9rem;color:#555}
+.card{background:#fff;border-radius:10px;padding:1rem;margin:1rem 0;box-shadow:0 1px 6px rgba(0,0,0,.1)}
+.card h2{margin-top:0;font-size:1.15rem;color:#5a2d0c}
+select{width:100%;padding:.7rem;font-size:1rem;border:1px solid #bbb;border-radius:6px;background:#fff}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:34rem}
+th,td{padding:.6rem;border-bottom:1px solid #e5e0d6;text-align:left;vertical-align:middle}
+.badge{display:inline-block;padding:.1rem .6rem;border-radius:999px;font-size:.85rem;background:#e6f4e6;color:#145214}
+.badge.off{background:#eee;color:#555}
+.inline-form{display:inline;margin:0}
+.inline-form button,.small{margin:0;padding:.4rem .8rem;font-size:.9rem;min-height:40px}
+.secondary{background:#fff;color:#5a2d0c;border:1px solid #5a2d0c}
+.secondary:hover{background:#f0e6d8}
+@media (min-width:52rem){
+  .menu-toggle{display:none}
+  .shell{display:flex;align-items:flex-start}
+  .sidenav{display:block;flex:0 0 15rem;position:sticky;top:3.6rem;min-height:calc(100vh - 3.6rem);border-bottom:0;border-right:1px solid #ddd;padding:.8rem}
+  .content{flex:1 1 auto;padding:1.5rem}
+  .stats{grid-template-columns:repeat(3,1fr)}
+}
+textarea{width:100%;padding:.7rem;font-size:1rem;border:1px solid #bbb;border-radius:6px;font-family:inherit}
+input[type=date],input[type=file]{width:100%;padding:.6rem;font-size:1rem;border:1px solid #bbb;border-radius:6px;background:#fff}
+label.check{display:flex;gap:.5rem;align-items:center;font-weight:400}
+label.check input{width:1.2rem;height:1.2rem}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.filters .btn{margin:0}
+.photo-admin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:1rem;margin:1rem 0}
+.photo-admin{background:#fff;border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,.1);overflow:hidden;display:flex;flex-direction:column}
+.photo-admin img{width:100%;height:10rem;object-fit:cover;display:block;background:#eee}
+.photo-meta{padding:.6rem .7rem;font-size:.9rem}
+.photo-actions{padding:0 .7rem .7rem;display:flex;flex-wrap:wrap;gap:.3rem;margin-top:auto}
+.photo-actions .btn,.photo-actions button{margin:0}
+.edit-preview{max-width:100%;max-height:16rem;border-radius:8px;display:block;margin-bottom:.5rem}
+.leader-photo{display:flex;align-items:center;gap:1rem;margin-bottom:.5rem}
+.leader-photo img{width:7rem;height:7rem;border-radius:50%;object-fit:cover;background:#eee;border:2px solid #d9c9a8}
+
+/* Phones: each table row becomes a card, so Edit / Publish / Delete are always on screen. */
+@media (max-width: 51.99rem) {
+  table.stack{min-width:0}
+  table.stack thead{display:none}
+  table.stack,table.stack tbody{display:block}
+  table.stack tr{display:block;background:#fff;border:1px solid #e5e0d6;border-radius:10px;margin:0 0 .8rem;padding:.4rem .7rem}
+  table.stack td{display:flex;gap:.8rem;justify-content:space-between;align-items:center;border:0;border-bottom:1px solid #f0ebe0;padding:.45rem 0;text-align:right}
+  table.stack td:last-child{border-bottom:0}
+  table.stack td::before{content:attr(data-label);font-weight:600;color:#5a2d0c;text-align:left;flex:0 0 auto}
+  table.stack td.actions{flex-wrap:wrap;justify-content:flex-start;gap:.4rem}
+  table.stack td.actions::before{display:none}
+}

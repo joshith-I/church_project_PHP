@@ -1,0 +1,11 @@
+# Keep old bookmarks working after converting pages to PHP.
+Options -Indexes
+DirectoryIndex index.php index.html
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^announcement\.html$ announcement.php [R=301,L]
+    RewriteRule ^gallery\.html$ gallery.php [R=301,L]
+    RewriteRule ^contact\.html$ contact.php [R=301,L]
+    RewriteRule ^index\.html$ index.php [R=301,L]
+    RewriteRule ^about\.html$ about.php [R=301,L]
+</IfModule>

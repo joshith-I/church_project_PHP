@@ -1,0 +1,325 @@
+/*contact CSS*/
+.contactus{
+    font-size: 24px;
+    color: var(--c-heading);
+    font-weight: bold;
+    padding: 10px 20px;
+    text-align: center;
+}
+.line1{
+    font-size: 40px;
+    margin-bottom: -20px;
+}
+/*contact details CSS*/
+.details{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--c-blue);
+    border: 3px solid var(--c-goldenrod);
+    color: white;
+    margin: 0 200px 75px 200px;
+    align-items: stretch;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.d1, .d3, .d4{
+    /* equal-height cards: content is centred instead of hand-tuned vertical paddings (33/50/49px) */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow-wrap: anywhere;
+}
+.d1{
+    flex: 1;
+    padding: 15px;
+    border: 2px solid var(--c-gold-bright);
+    margin: 0 20px 0 20px;
+    text-align: center;
+}
+.details .c{
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: -5px;
+}
+.d3{
+    flex: 1.6; /* email address is the longest line - give it room so it does not break mid-word */
+    padding: 15px;
+    border: 2px solid var(--c-gold-bright);
+    margin: 0 20px 0 20px;
+    text-align: center;
+}
+.d4{
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    border: 2px solid var(--c-gold-bright);
+    margin: 0 20px 0 20px;
+    text-align: center;
+}
+.d1:hover, .d3:hover, .d4:hover{
+    color:var(--c-gold-bright);
+    background-color: var(--c-blue-deep);
+    border: 2px solid white;
+    text-align: center;
+    transform:translateY(-5px);
+}
+
+/*Priest contact CSS*/
+.priestcontact{
+    display:block;
+    padding-left: 20px;
+}
+.contact1{
+    text-align: center;
+}
+.priestcontact img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border-style: double;
+    border-color: var(--c-goldenrod);
+    border-width: 7px;
+}
+.priestcontact h2{
+    color: var(--c-text);
+    text-align: center;
+    margin-bottom: 8px;
+}
+.priestcontact h3{
+    color: var(--c-text);
+    text-align: center;
+    margin-bottom: 4px;
+    margin-top: 2px;
+}
+.priestcontact p{
+    color: var(--c-text);
+    font-size: 16px;
+    margin-top: 1px;
+    margin-bottom: 5px;
+}
+
+.othercontact{
+    padding-top: 20px;
+    padding-bottom: 10px;
+    display:flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-around;
+}
+/*assist contact CSS*/
+.assistcontact{
+    padding-left: 20px;
+}
+.assistcontact img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border-style: double;
+    border-color: silver;
+    border-width: 7px;
+}
+.assistcontact h2{
+    color: var(--c-text);
+    margin-bottom: 8px;
+    text-align: center;
+}
+.assistcontact h3{
+    color: var(--c-text);
+    margin-bottom: 4px;
+    margin-top: 2px;
+}
+.assistcontact p{
+    color: var(--c-text);
+    font-size: 16px;
+    margin-top: 1px;
+    margin-bottom: 3px;
+}
+
+/*secratry contact CSS*/
+.secratrycontact{
+    padding-left: 20px;
+}
+.secratrycontact img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border-style: double;
+    border-color: silver;
+    border-width: 7px;
+}
+.secratrycontact h2{
+    color: var(--c-text);
+    margin-bottom: 8px;
+    text-align: center;
+}
+.secratrycontact h3{
+    color: var(--c-text);
+    margin-bottom: 4px;
+    margin-top: 2px;
+}
+.secratrycontact p{
+    color: var(--c-text);
+    font-size: 16px;
+    margin-top: 1px;
+    margin-bottom: 3px;
+}
+/*treasurer contact CSS*/
+.treasurercontact{
+    padding-left: 20px;
+}
+.treasurercontact img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border-style: double;
+    border-color: silver;
+    border-width: 7px;
+}
+.treasurercontact h2{
+    color: var(--c-text);
+    margin-bottom: 8px;
+    text-align: center;
+}
+.treasurercontact h3{
+    color: var(--c-text);
+    margin-bottom: 4px;
+    margin-top: 2px;
+}
+.treasurercontact p{
+    color: var(--c-text);
+    font-size: 16px;
+    margin-top: 1px;
+    margin-bottom: 3px;
+}
+.find-us-section {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.find-us-section h2 {
+    color: var(--c-red-dark);
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Outer Main Golden Border Container */
+.find-us-card {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    background-color: var(--c-cream-accent);
+    border: 2px solid var(--c-goldenrod);
+    border-radius: 16px;
+    padding: 10px; /* Small inner padding for clean gap */
+    gap: 10px;     /* Map-kum Address-kum naduvula tiny gap */
+    width: 85%;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Left Map Styling */
+.map-box {
+    width: 68%;
+    height: 250px;
+    display: flex;
+    border-radius: 10px; /* Map corners rounded */
+    overflow: hidden;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Right Address Styling (Complete White Area) */
+.address-box {
+    width: 32%;
+    background-color: #ffffff;
+    border-radius: 10px; /* Address box corners rounded */
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.address-box h3 {
+    margin: 0 0 8px 0;
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.address-box p {
+    margin: 2px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.address-box .pincode {
+    margin-bottom: 12px;
+}
+
+.directions-btn {
+    display: inline-block;
+    width: fit-content;
+    background-color: var(--c-red-dark);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+   
+}
+
+.directions-btn:hover {
+    background-color: var(--c-red);
+     transform: translateY(-2px);
+}
+
+/*Responsive*/
+@media (max-width: 1300px){
+    .details{
+        flex-wrap: wrap;
+        margin: 0 40px 50px;
+        gap: 15px 0;
+    }
+    .d1, .d3, .d4{
+        flex: 1 1 40%;
+    }
+}
+@media (max-width: 768px){
+    .line1{
+        font-size: 30px;
+    }
+    .details{
+        margin: 0 15px 40px;
+        padding: 15px;
+    }
+    .d1, .d3, .d4{
+        flex: 1 1 100%;
+        margin: 0;
+    }
+    .priestcontact{
+        padding-left: 0;
+    }
+    .find-us-card{
+        flex-direction: column;
+        width: 92%;
+    }
+    .map-box, .address-box{
+        width: 100%;
+    }
+    .map-box{
+        height: 250px;
+    }
+}

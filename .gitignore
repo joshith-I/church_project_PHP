@@ -1,0 +1,7 @@
+includes/config.php
+uploads/gallery/*
+uploads/leadership/*
+storage/announcements/*
+!**/index.php
+!**/.gitkeep
+!**/.htaccess

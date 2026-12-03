@@ -1,0 +1,260 @@
+/*About page CSS*/
+/*
+  * Four alternating sections share the same rules:
+  *   .about / .about2 / .about3 / .about4  = section
+  *   .img1-.img4                           = photo box
+  *   .saint, .pic2, .pic3, .pic4           = text box
+  * One gutter value keeps the heading, photo and text on the same left edge.
+  */
+:root{
+    --about-gutter: 40px;
+}
+
+div.about, .about2, .about3, .about4, .about5{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 5px 20px;
+    padding: 0 var(--about-gutter);
+    color: var(--c-text);
+}
+.about2{
+    margin: 50px 0;
+}
+.about3, .about4, .about5{
+    margin-bottom: 20px;
+}
+
+div.about h1, .about2 h1, .about3 h1, .about4 h1, .about5 h1{
+    flex: 0 0 100%;
+    margin: 0.67em 0 10px;
+    color: var(--c-heading);
+    font-size: 28px;
+    font-weight: bold;
+}
+/* photo */
+.img1, .img2, .img3, .img4, .img5{
+    flex: 0 0 300px;
+    max-width: 100%;
+    margin: 5px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.img1 img, .img4 img, .img5 img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+    border: 3px solid var(--c-goldenrod);
+}
+.img2 img, .img3 img{
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 3px solid var(--c-goldenrod);
+}
+.pic3 p{
+    white-space: pre-line;
+}
+.priest_history{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 5px 20px;
+    padding: 0 var(--about-gutter);
+    color: var(--c-text);
+}
+.priest_history h1{
+    flex: 0 0 100%;
+    margin: 0.67em 0 10px;
+    color: var(--c-heading);
+    font-size: 28px;
+    font-weight: bold;
+}
+/* Priest's history: small photos, 4 per row (7 priests = 2 rows), more rows are added automatically */
+.priest_history .priest_details{
+    flex: 0 0 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px 20px;
+    margin: 5px 0 30px;
+}
+.priest_card{
+    text-align: center;
+}
+.priest_card img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 10;
+    height: auto;
+    object-fit: cover;
+    border: 3px solid var(--c-goldenrod);
+}
+.priest_history .priest_card .name{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 0 2px;
+    color: var(--c-heading);
+}
+.priest_history .priest_card .timeline{
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+    color: var(--c-text);
+}
+/* text box */
+.saint, .pic2, .pic3, .pic4, .pic5{
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 5px 0 0;
+    padding: 10px 15px;
+    border: 3px solid var(--c-goldenrod);
+    text-align: justify;
+    font-size: 16px;
+    color: var(--c-text);
+    overflow-wrap: break-word;
+}
+.saint p, .pic2 p, .pic3 p, .pic4 p, .pic5 p{
+    line-height: 1.6;
+    color: var(--c-text);
+    font-weight: normal;
+    margin: 0;
+}
+
+.about_head{
+    margin: 1em 0 10px;
+    color: var(--c-heading);
+    font-size: 18px;
+    font-weight: bold;
+}
+.pic4 > .about_head:first-child{
+    margin-top: 0;
+}
+.pic4 > p + p{
+    margin-top: 0;
+}
+
+.read-more {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.read-more a {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: var(--c-red-dark);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: filter 0.3s ease;
+}
+
+.read-more a:hover {
+    filter: brightness(0.8);
+}
+/*Information*/
+.info-section{
+    background-color: var(--c-blue2);
+    border: 3px solid var(--c-goldenrod);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+.info-box h2{
+    color: var(--c-gold-bright);
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0px;
+}
+.info-box p{
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    margin: 5px 0 0 0;
+}
+/*Tablet and phone: one column. Photo and text both span the full width of the
+  same gutter, so their edges line up with the heading above them.*/
+@media (max-width: 900px){
+    :root{
+        --about-gutter: 20px;
+    }
+    div.about h1, .about2 h1, .about3 h1, .about4 h1, .about5 h1{
+        font-size: 24px;
+    }
+    div.about, .about2, .about3, .about4, .about5{
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        gap: 12px;
+    }
+    .about2{
+        margin: 35px 0;
+    }
+    /* In mobile/tablet view: Image comes up, paragraph/text goes down */
+    div.about h1, .about2 h1, .about3 h1, .about4 h1, .about5 h1{
+        order: 1;
+    }
+    .img1, .img2, .img3, .img4, .img5{
+        order: 2;
+        flex: 0 0 auto;
+        max-width: none;
+        margin: 0;
+    }
+    .saint, .pic2, .pic3, .pic4, .pic5{
+        order: 3;
+        flex: 0 0 auto;
+        margin: 0;
+        text-align: left;
+    }
+    .img1 img, .img2 img, .img3 img, .img4 img, .img5 img{
+        height: auto;
+        aspect-ratio: 16 / 10;
+        max-height: 340px;
+    }
+    /* When there are 2 images in one line, keep both on the same line side-by-side */
+    .img2, .img3, .img4{
+        flex-direction: row;
+        gap: 10px;
+    }
+    .img2 img, .img3 img, .img4 img{
+        flex: 1 1 0;
+        min-width: 0;
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        max-height: 260px;
+    }
+    .priest_history .priest_details{
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    .info-section{
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+@media (max-width: 480px){
+    .priest_history .priest_details{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+    .priest_history .priest_card .name{
+        font-size: 16px;
+    }
+    .saint, .pic2, .pic3, .pic4, .pic5{
+        font-size: 15px;
+    }
+    .info-box h2{
+        font-size: 34px;
+    }
+}
+/*Tamil: keep text justified with proper hyphenation and word breaks*/
+html[lang="ta"] .saint, html[lang="ta"] .pic2, html[lang="ta"] .pic3, html[lang="ta"] .pic4, html[lang="ta"] .pic5{
+    text-align: justify;
+    text-justify: inter-word;
+}
